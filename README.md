@@ -17,3 +17,14 @@ Grade: F
 Status: not passed
 Description: You failed.
 
+__________________________________
+ნოლის შემთხვევასი დაწერს 
+Score: 0
+Grade: F
+Status: not passed
+Description: You failed.
+
+
+
+
+
