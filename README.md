@@ -1,9 +1,19 @@
-friends evne : true
-Bill: 87
-Friends: 4
-Leftover: 3
-Each share: 21
-Wallet: 25
-Can pay: true
-NaN
- NaN-ს იმიტომ წერს რომ ეს არ არის ნომერი ის იშიფრება როგორც  not a number
+ეს მაღალი ქუის შემთხვევაში
+Score: 93
+Grade: A
+Status: passed
+Description: Excellent!
+__________________________________
+ამას დაწერს როდესაც გაუშვებთ კოდს
+Score: 87
+Grade: B
+Status: passed
+Description: Good job!
+
+____________________________________
+ეს დაბალი ქულის შემთხვევაში
+Score: 50
+Grade: F
+Status: not passed
+Description: You failed.
+
