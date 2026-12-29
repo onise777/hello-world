@@ -6,7 +6,7 @@ Status: passed
 Description: Good job!
 
 // 0-ის შემთხვევაში
-
+Score: 0
 Grade: F
 Status: not passed
 Description: You failed.
@@ -21,9 +21,9 @@ Description: You failed.
 //51-ის შემთხვევაში
 
 Score: 51
-Grade: B
+Grade: E
 Status: passed
-Description: Good job!
+Description: Barely passed.
 
 //100-ის შემთხვევაში
 
